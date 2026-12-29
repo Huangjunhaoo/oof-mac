@@ -2,11 +2,13 @@
 
 给 Apple 芯片 Mac 的双轨鼓机与采样器。把两段鼓放在一起，让它们各走自己的拍子，再把拍手、口哨或揉纸声变成鼓点。
 
-**[下载最新版与图解说明书](https://github.com/Huangjunhaoo/oof-mac/releases/latest)**　·　macOS 15 或更新版本
+**[下载 Mac 应用](https://github.com/Huangjunhaoo/oof-mac/releases/download/v0.5.36/OOF-0.5.36.zip)**　·　[中文图解](https://github.com/Huangjunhaoo/oof-mac/releases/download/v0.5.36/OOF-Quick-Start-zh.pdf)　·　[完整源码包](https://github.com/Huangjunhaoo/oof-mac/releases/download/v0.5.36/OOF-0.5.36-source.zip)　·　[构建指南](BUILD.md)
+
+Apple 芯片 · macOS 15 或更新版本 · [非商用许可](LICENSE)
 
 ## 第一次打开
 
-1. 在发布页的 **Assets** 里下载 **OOF-0.5.36.zip**。GitHub 自动生成的 Source code 压缩包里没有应用。
+1. 点上方「下载 Mac 应用」，保存 **OOF-0.5.36.zip**。
 2. 解压，把 **OOF!.app** 拖入「应用程序」。这版使用本机签名，未经 Apple 公证，首次打开时系统可能提示。
 3. 按空格开始播放，再按一次停止。第一次打开会出现八步教程，随时点顶部的「？」重看。
 
@@ -29,3 +31,13 @@
 ## 素材与说明
 
 应用会匹配本机已有的 Live、Logic 循环。缺少匹配素材时会改用内置鼓声，保留速度和拍号。分享包内附四页图解、详细参考及录音来源说明。
+
+## 源码与授权
+
+OOF! 原创源码及编译版采用 [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)。仅限许可范围内的非商业使用。其他商业用途须另获授权。第三方素材保留原许可。
+
+[阅读源码](Source) · [编译和运行测试](BUILD.md) · [查看许可证](LICENSE)
+
+分发软件或修改版时，请随附许可原文或其网址，并保留下列声明。
+
+Required Notice: Copyright 2026 Huangjunhaoo (https://github.com/Huangjunhaoo)
