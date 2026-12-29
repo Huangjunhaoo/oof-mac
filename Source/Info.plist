@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>OOF!</string>
+	<key>CFBundleExecutable</key>
+	<string>OOF</string>
+	<key>CFBundleIconFile</key>
+	<string>OOF</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.jiwan.OOF.share.v536</string>
+	<key>CFBundleName</key>
+	<string>OOF!</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.5.36</string>
+	<key>CFBundleVersion</key>
+	<string>145</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Quick Cook 使用麦克风进行实时监听和录音。监听可随时关闭，单独监听不会保存音频。所有声音只在本机处理。</string>
+</dict>
+</plist>
